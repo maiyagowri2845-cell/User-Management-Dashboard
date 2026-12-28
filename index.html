@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>User Management Dashboard</h1>
+    <p>Manage and explore user information</p>
+</header>
+
+<main>
+<section id="user-section">
+    <h2>Users</h2>
+    <!-- Search and Filter -->
+    <div class="search-filter">
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search users by name..."
+        >
+        <select id="city-filter">
+            <option value="all">All Cities</option>
+        </select>
+    </div>
+    <!-- Status message -->
+     <p id="status-message" role="status"></p>
+     <!-- User Cards -->
+     <div id="user-container">
+     </div>
+</section>
+
+<section id="selected-user-section">
+    <h2>Selected User</h2>
+    <div id="selected-user-container">
+        <p>No user selected yet.</p>
+    </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+}
+
+#user-section h2 {
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+#user-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.user-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.user-card h3 {
+    color: #2563a6;
+    margin-bottom: 15px;
+}
+
+.user-card p {
+    margin-bottom: 10px;
+    color: #444;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    #user-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    #user-container {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 15px;
+    }
+}
+
+
+
+
+.search-filter {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+#search-input,
+#city-filter {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#search-input {
+    flex: 1;
+}
+
+#city-filter {
+    width: 220px;
+    background-color: white;
+}
+
+@media (max-width: 500px) {
+
+    .search-filter {
+        flex-direction: column;
+    }
+
+    #city-filter {
+        width: 100%;
+    }
+
+}
+
+#status-message {
+    margin-bottom: 20px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.loading {
+    color: #2563a6;
+}
+
+.error {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.no-users {
+    color: #666;
+    text-align: center;
+    padding: 25px;
+    grid-column: 1 / -1;
+}
+
+
+
+.select-button {
+    padding: 10px 16px;
+    background-color: #2563a6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.select-button:hover {
+    background-color: #1e3a5f;
+}
+
+#selected-user-section {
+    margin-top: 40px;
+}
+
+#selected-user-section h2 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+.selected-user-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #2563a6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.selected-user-card h3 {
+    color: #2563a6;
+    margin-bottom: 15px;
+}
+
+.selected-user-card p {
+    margin-bottom: 10px;
+    color: #444;
+}
